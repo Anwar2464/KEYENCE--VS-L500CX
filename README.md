@@ -1,1 +1,1 @@
-# CandleV2
+# KEYENCE--VS-L500CX
